@@ -36,7 +36,7 @@ jobs:
           ./mvnw $MAVEN_ARGS -Pcoverage verify
           sonar:sonar
           -Dsonar.host.url=https://sonarcloud.io
-          -Dsonar.organization=fkaratas
-          -Dsonar.projectKey=fkaratas_whitelabel-password-generator
+          -Dsonar.organization=hfkaratas
+          -Dsonar.projectKey=hfkaratas_whitelabel-password-generator
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}        
